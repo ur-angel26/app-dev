@@ -1,6 +1,6 @@
 # app-dev
 My first repository
-# My Favorite Series: *Stranger Things*
+# My Favorite Series: *BOOTS*
 
 ![BOOTS](https://www.netflix.com/tudum/articles/boots-tv-series-miles-heizer-vera-farmiga)
 
