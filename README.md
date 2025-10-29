@@ -2,11 +2,10 @@
 My first repository
 # My Favorite Series: *Stranger Things*
 
-![Stranger Things Poster](https://upload.wikimedia.org/wikipedia/en/f/f7/Stranger_Things_season_4.jpg)
+![BOOTS](https://www.netflix.com/tudum/articles/boots-tv-series-miles-heizer-vera-farmiga)
 
 ## 📖 Overview
-**Stranger Things** is a sci-fi horror series created by *The Duffer Brothers* and released on **Netflix**.  
-It combines elements of **mystery**, **supernatural events**, and **1980s nostalgia**.
+**BOOTS** BOOTS is a one-hour comedic drama that delivers an irreverent, offbeat take on the coming-of-age story. Set in the tough, unpredictable world of the 1990s US Marine Corps when being gay in the military was still illegal. **drama-comedy**, **historical**, and **1990s nostalgia**.
 
 ---
 
